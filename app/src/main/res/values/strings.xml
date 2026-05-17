@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Namma Santhe Ledger</string>
+    <string name="total_outstanding">Total Outstanding Dues (Udari)</string>
+    <string name="today_sales">Today\'s Sales Total</string>
+    <string name="active_customers">Active Customers</string>
+    <string name="search_customers">Search customers by name...</string>
+    <string name="recent_customers">Recent Customers</string>
+    <string name="empty_customers">No customers yet. Add your first Santhe customer! 🛒</string>
+    <string name="select_customer">Select Customer</string>
+    <string name="new_customer">New Customer</string>
+    <string name="udari_credit">Udari (Credit) 🔴</string>
+    <string name="payment_received">Payment Received 🟢</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone (Optional)</string>
+    <string name="confirm">Confirm</string>
+    <string name="settings">Settings</string>
+    <string name="daily_summary">Daily Summary</string>
+    <string name="vendor_name">Vendor Name</string>
+    <string name="language">Language</string>
+    <string name="clear_data">Clear All Data</string>
+    <string name="version">App Version 1.0</string>
+    <string name="send_whatsapp">Send WhatsApp Reminder</string>
+    <string name="no_transactions">No transactions yet.</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ನಮ್ಮ ಸಂತೆ ಲೆಡ್ಜರ್</string>
+    <string name="total_outstanding">ಒಟ್ಟು ಬಾಕಿ ಇರುವ ಉದರಿ</string>
+    <string name="today_sales">ಇಂದಿನ ಮಾರಾಟದ ಮೊತ್ತ</string>
+    <string name="active_customers">ಸಕ್ರಿಯ ಗ್ರಾಹಕರು</string>
+    <string name="search_customers">ಹೆಸರಿನ ಮೂಲಕ ಹುಡುಕಿ...</string>
+    <string name="recent_customers">ಇತ್ತೀಚಿನ ಗ್ರಾಹಕರು</string>
+    <string name="empty_customers">ಇನ್ನೂ ಯಾವುದೇ ಗ್ರಾಹಕರು ಇಲ್ಲ. ನಿಮ್ಮ ಮೊದಲ ಸಂತೆ ಗ್ರಾಹಕರನ್ನು ಸೇರಿಸಿ! 🛒</string>
+    <string name="select_customer">ಗ್ರಾಹಕರನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="new_customer">ಹೊಸ ಗ್ರಾಹಕರು</string>
+    <string name="udari_credit">ಉದರಿ (ಸಾಲ) 🔴</string>
+    <string name="payment_received">ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ 🟢</string>
+    <string name="name">ಹೆಸರು</string>
+    <string name="phone">ಫೋನ್ (ಐಚ್ಛಿಕ)</string>
+    <string name="confirm">ಸ್ಥಿರೀಕರಿಸಿ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="daily_summary">ದಿನದ ಸಾರಾಂಶ</string>
+    <string name="vendor_name">ಮಾರಾಟಗಾರರ ಹೆಸರು</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="clear_data">ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಅಳಿಸಿ</string>
+    <string name="version">ಆಪ್ ಆವೃತ್ತಿ 1.0</string>
+    <string name="send_whatsapp">ವಾಟ್ಸಾಪ್ ಜ್ಞಾಪನೆ ಕಳುಹಿಸಿ</string>
+    <string name="no_transactions">ಯಾವುದೇ ವಹಿವಾಟುಗಳು ಇನ್ನೂ ಇಲ್ಲ.</string>
+</resources>
